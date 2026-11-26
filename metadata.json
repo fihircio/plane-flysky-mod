@@ -1,0 +1,6 @@
+{
+  "name": "RidgeWing Soar",
+  "description": "3D RC soaring motor-glider simulator in single-player or local two-player split-screen with realistic aerodynamics, dynamic ridge lift, thermals, and controller calibration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
